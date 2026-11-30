@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pong</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="pong.js" defer></script>
+</head>
+<body>
+  <main class="game">
+    <h1 class="title">Pong</h1>
+
+    <p class="scoreboard">
+      <span class="score-label">Player</span>
+      <span id="player-score" class="score">0</span>
+      <span>-</span>
+      <span id="computer-score" class="score">0</span>
+      <span class="score-label">Computer</span>
+    </p>
+
+    <canvas id="game-canvas" class="court" width="800" height="500">
+      Pong court: your paddle is on the left and the computer's paddle is on the right.
+    </canvas>
+
+    <p id="message" class="message" role="status">Press Space to start.</p>
+    <p class="hint" style="color: #9aa0a6; font-size: 0.9rem;">
+      You control the left paddle with W / S or the Up / Down arrow keys. Space pauses the game.
+    </p>
+  </main>
+</body>
+</html>
